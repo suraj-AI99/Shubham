@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubham Hada | CV</title>
+<style>
+  :root {
+    --ink: #22262a;
+    --soft-ink: #555d64;
+    --accent: #9a4a24;
+    --line: #e2ddd5;
+    --paper: #fffefc;
+    --desk: #eeebe5;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--desk);
+    color: var(--ink);
+    font: 16px/1.6 Calibri, "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+  }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  a:hover { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .cv {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 52px 56px;
+    background: var(--paper);
+    border-radius: 6px;
+    box-shadow: 0 2px 16px rgba(0,0,0,.08);
+  }
+
+  header { border-bottom: 3px solid var(--ink); padding-bottom: 22px; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+  h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.15; }
+  .title { margin: 6px 0 14px; color: var(--accent); font-size: 1.125rem; font-weight: 700; }
+  .contact li { margin: 0; }
+  .contact { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 0; padding: 0; list-style: none; }
+
+  section { padding: 24px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; padding-bottom: 0; }
+  h2 { margin: 0 0 14px; text-transform: uppercase; font-size: 1.125rem; line-height: 1.4; color: var(--accent); }
+  h3 { margin: 0; font-size: 1.125rem; line-height: 1.4; }
+  p { margin: 0; }
+  p + p { margin-top: 10px; }
+  .job p + p { margin-top: 0; }
+
+  .job + .job { margin-top: 24px; }
+  .role { font-weight: 700; }
+  .where { color: var(--soft-ink); }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  li::marker { color: var(--accent); }
+
+  dl { margin: 0; }
+  .row { display: block; }
+  .row + .row { margin-top: 10px; }
+  dt { display: inline; font-weight: 700; }
+  dt::after { content: ": "; }
+  dd { display: inline; margin: 0; }
+
+  .edu + .edu { margin-top: 16px; }
+
+  .save {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--ink);
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  @media (max-width: 700px) {
+    body { padding: 0 0 24px; background: var(--paper); }
+    .cv { padding: 28px 20px; box-shadow: none; border-radius: 0; }
+    .contact { flex-direction: column; gap: 4px; }
+      .save { width: calc(100% - 40px); }
+  }
+
+  @page { size: A4; margin: 14mm 15mm; }
+  @media print {
+    body { padding: 0; background: #fff; font-size: 10.5pt; line-height: 1.45; }
+    .cv { max-width: none; padding: 0; background: #fff; box-shadow: none; }
+    header { padding-bottom: 12px; }
+    h1 { font-size: 24pt; }
+    .title, h3 { font-size: 12pt; }
+    h2 { font-size: 12pt; }
+    section { padding: 11px 0; }
+    h2 { margin-bottom: 8px; }
+    .job, .edu, .row { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+    .job + .job { margin-top: 14px; }
+    a { text-decoration: none; }
+    .save { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<main class="cv">
+  <header>
+    <h1>Shubham Hada</h1>
+    <p class="title">Senior VFX Artist &amp; Video Editor</p>
+    <ul class="contact">
+      <li>Bhilwara, Rajasthan</li>
+      <li><a href="tel:+917014509944">+91 70145 09944</a></li>
+      <li><a href="mailto:shubhamsinghhada11@gmail.com">shubhamsinghhada11@gmail.com</a></li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <div>
+      <p>I turn raw footage and rough ideas into videos and designs that people actually want to watch. Over the last 5+ years I have worked on VFX, 3D and 2D editing, motion graphics and graphic design for clients in India and Dubai.</p>
+      <p>So far I have delivered 120+ video assets, from promos and ads to social media campaigns and brand creatives, including agency and B2B work.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <div>
+      <article class="job">
+        <h3>Senior VFX Artist, Digital Marketing &amp; Video Editor</h3>
+        <p class="where"><strong>PVL Tours and Travels</strong> | Travel &amp; Tourism Industry | Oct 2026 – Present</p>
+        <ul>
+          <li>Edit destination footage into promo videos with transitions, captions and music.</li>
+          <li>Create motion graphics, 3D elements and VFX for promotional videos.</li>
+          <li>Design social posts and travel brochures that make itineraries and packages easy to understand.</li>
+          <li>Resize and adapt campaigns for reels, stories and feed posts while keeping the brand consistent.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3>VFX Artist, Digital Marketing &amp; Video Editor</h3>
+        <p class="where"><strong>Alrama</strong> | Dubai, UAE (Remote and onsite projects) | Dec 2023 – Sep 2026</p>
+        <ul>
+          <li>Created commercial, promo and social media video campaigns using 3D and VFX.</li>
+          <li>Designed brand and social media creatives for agency clients.</li>
+          <li>Worked on paid digital marketing and social media campaigns across global platforms.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3>Motion Graphics &amp; 2D/3D Video Editor</h3>
+        <p class="where"><strong>Kyanite Media</strong> | Ahmedabad, India | Jan 2022 – Nov 2023</p>
+        <ul>
+          <li>Made advertising videos and motion graphics in After Effects and Premiere Pro.</li>
+          <li>Worked with copywriters to shape visual stories for agency clients.</li>
+          <li>Managed production schedules and polished videos with VFX compositing.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3>Graphic Designer</h3>
+        <p class="where"><strong>AP Creation</strong> | Ahmedabad, India | Apr 2021 – Dec 2021</p>
+        <ul>
+          <li>Designed banners, posters and brand identity material for print and digital.</li>
+          <li>Delivered marketing campaign assets within project timelines.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl>
+      <div class="row"><dt>Video &amp; VFX</dt><dd>Video editing, VFX compositing, 3D animation, motion graphics, storyboarding</dd></div>
+      <div class="row"><dt>Design &amp; marketing</dt><dd>Graphic design, branding, social media creatives, promotional and digital campaigns</dd></div>
+      <div class="row"><dt>Software</dt><dd>After Effects, Premiere Pro, Photoshop, Illustrator, Audition, CorelDRAW</dd></div>
+      <div class="row"><dt>AI Tools</dt><dd>GPT and Gemini for everyday creative work</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div>
+      <div class="edu">
+        <h3>Advanced Diploma in Animation, VFX &amp; Graphic Design</h3>
+        <p>Arena Animation, Ahmedabad | 2021 – 2023</p>
+        <p>Animation, visual effects, motion graphics, graphic design and video editing</p>
+      </div>
+      <div class="edu">
+        <h3>Bachelor of Arts (BA)</h3>
+        <p class="where">2023</p>
+      </div>
+      <div class="edu">
+        <h3>12th Grade, RBSE</h3>
+        <p class="where">2019</p>
+      </div>
+      <div class="edu">
+        <h3>10th Grade, RBSE</h3>
+        <p class="where">2017</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Additional Information</h2>
+    <dl>
+      <div class="row"><dt>Languages</dt><dd>English, Hindi, Gujarati</dd></div>
+      <div class="row"><dt>Interests</dt><dd>I enjoy 3D creation, travelling, painting and dance.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<button class="save" type="button" onclick="window.print()">Save as PDF / Print</button>
+
+</body>
+</html>
