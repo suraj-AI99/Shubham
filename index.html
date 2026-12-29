@@ -66,6 +66,9 @@
 
   .edu + .edu { margin-top: 16px; }
 
+  .chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 4px 24px; margin: 0; }
+  .chips li { margin: 0; }
+
   .save {
     display: block;
     margin: 20px auto 0;
@@ -88,6 +91,7 @@
 
   @page { size: A4; margin: 14mm 15mm; }
   @media print {
+    .chips { grid-template-columns: repeat(3, 1fr); gap: 2px 16px; }
     body { padding: 0; background: #fff; font-size: 10.5pt; line-height: 1.45; }
     .cv { max-width: none; padding: 0; background: #fff; box-shadow: none; }
     header { padding-bottom: 12px; }
@@ -111,7 +115,7 @@
     <h1>Shubham Hada</h1>
     <p class="title">Senior VFX Artist &amp; Video Editor</p>
     <ul class="contact">
-      <li>Bhilwara, Rajasthan</li>
+      <li>Bhilwara, Rajasthan, India</li>
       <li><a href="tel:+917014509944">+91 70145 09944</a></li>
       <li><a href="mailto:shubhamsinghhada11@gmail.com">shubhamsinghhada11@gmail.com</a></li>
     </ul>
@@ -119,9 +123,44 @@
 
   <section>
     <h2>Professional Summary</h2>
+    <p>Creative professional with 5+ years of experience in VFX, 3D and 2D video editing, motion graphics, and graphic design. Experienced in producing promotional videos, advertising creatives, brand assets, and social media campaigns for clients in India and Dubai. Comfortable using GPT and Gemini to support everyday creative workflows.</p>
+  </section>
+
+  <section>
+    <h2>Core Skills</h2>
+    <ul class="chips">
+      <li>VFX &amp; Compositing</li>
+      <li>3D Animation &amp; Integration</li>
+      <li>Motion Graphics</li>
+      <li>Video Editing</li>
+      <li>Graphic Design &amp; Branding</li>
+      <li>Digital Marketing</li>
+      <li>Social Media Creatives</li>
+      <li>Storyboarding</li>
+      <li>Promotional Campaigns</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
     <div>
-      <p>I turn raw footage and rough ideas into videos and designs that people actually want to watch. Over the last 5+ years I have worked on VFX, 3D and 2D editing, motion graphics and graphic design for clients in India and Dubai.</p>
-      <p>So far I have delivered 120+ video assets, from promos and ads to social media campaigns and brand creatives, including agency and B2B work.</p>
+      <div class="edu">
+        <h3>Advanced Diploma in Animation, VFX &amp; Graphic Design</h3>
+        <p>Arena Animation, Ahmedabad | 2021 – 2023</p>
+        <p>Animation, visual effects, motion graphics, graphic design, and video editing.</p>
+      </div>
+      <div class="edu">
+        <h3>Bachelor of Arts (BA)</h3>
+        <p class="where">Undergraduate degree | Graduated 2023</p>
+      </div>
+      <div class="edu">
+        <h3>12th Grade</h3>
+        <p class="where">RBSE Board | Completed 2019</p>
+      </div>
+      <div class="edu">
+        <h3>10th Grade</h3>
+        <p class="where">RBSE Board | Completed 2017</p>
+      </div>
     </div>
   </section>
 
@@ -132,19 +171,19 @@
         <h3>Senior VFX Artist, Digital Marketing &amp; Video Editor</h3>
         <p class="where"><strong>PVL Tours and Travels</strong> | Travel &amp; Tourism Industry | Oct 2026 – Present</p>
         <ul>
-          <li>Edit destination footage into promo videos with transitions, captions and music.</li>
+          <li>Edit destination footage into promotional videos using transitions, captions, and music.</li>
           <li>Create motion graphics, 3D elements and VFX for promotional videos.</li>
-          <li>Design social posts and travel brochures that make itineraries and packages easy to understand.</li>
-          <li>Resize and adapt campaigns for reels, stories and feed posts while keeping the brand consistent.</li>
+          <li>Design social media posts and travel package brochures with clear itinerary and package information.</li>
+          <li>Adapt campaign creatives for reels, stories, and feed posts while maintaining consistent branding.</li>
         </ul>
       </article>
 
       <article class="job">
         <h3>VFX Artist, Digital Marketing &amp; Video Editor</h3>
-        <p class="where"><strong>Alrama</strong> | Dubai, UAE (Remote and onsite projects) | Dec 2023 – Sep 2026</p>
+        <p class="where"><strong>Alrama</strong> | Dubai, UAE · Remote / Onsite Projects | Dec 2023 – Sep 2026</p>
         <ul>
-          <li>Created commercial, promo and social media video campaigns using 3D and VFX.</li>
-          <li>Designed brand and social media creatives for agency clients.</li>
+          <li>Created commercial, promotional, and social media video campaigns with 3D and VFX elements.</li>
+          <li>Developed brand creatives and social media designs for agency clients.</li>
           <li>Worked on paid digital marketing and social media campaigns across global platforms.</li>
         </ul>
       </article>
@@ -153,9 +192,9 @@
         <h3>Motion Graphics &amp; 2D/3D Video Editor</h3>
         <p class="where"><strong>Kyanite Media</strong> | Ahmedabad, India | Jan 2022 – Nov 2023</p>
         <ul>
-          <li>Made advertising videos and motion graphics in After Effects and Premiere Pro.</li>
-          <li>Worked with copywriters to shape visual stories for agency clients.</li>
-          <li>Managed production schedules and polished videos with VFX compositing.</li>
+          <li>Produced advertising videos and motion graphics using Adobe After Effects and Premiere Pro.</li>
+          <li>Collaborated with copywriters on visual storytelling concepts for agency clients.</li>
+          <li>Managed production schedules and refined videos with VFX compositing.</li>
         </ul>
       </article>
 
@@ -163,51 +202,54 @@
         <h3>Graphic Designer</h3>
         <p class="where"><strong>AP Creation</strong> | Ahmedabad, India | Apr 2021 – Dec 2021</p>
         <ul>
-          <li>Designed banners, posters and brand identity material for print and digital.</li>
-          <li>Delivered marketing campaign assets within project timelines.</li>
+          <li>Designed print and digital banners, posters, and brand identity materials.</li>
+          <li>Prepared creative assets for marketing campaigns within project timelines.</li>
         </ul>
       </article>
     </div>
   </section>
 
   <section>
-    <h2>Skills</h2>
+    <h2>Software &amp; Creative Toolkit</h2>
+    <ul class="chips">
+      <li>Adobe After Effects</li>
+      <li>Adobe Premiere Pro</li>
+      <li>Adobe Photoshop</li>
+      <li>Adobe Illustrator</li>
+      <li>CorelDRAW</li>
+      <li>Adobe Audition</li>
+      <li>VFX Compositing</li>
+      <li>3D Animation</li>
+      <li>Motion Graphics</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Key Highlights</h2>
     <dl>
-      <div class="row"><dt>Video &amp; VFX</dt><dd>Video editing, VFX compositing, 3D animation, motion graphics, storyboarding</dd></div>
-      <div class="row"><dt>Design &amp; marketing</dt><dd>Graphic design, branding, social media creatives, promotional and digital campaigns</dd></div>
-      <div class="row"><dt>Software</dt><dd>After Effects, Premiere Pro, Photoshop, Illustrator, Audition, CorelDRAW</dd></div>
-      <div class="row"><dt>AI Tools</dt><dd>GPT and Gemini for everyday creative work</dd></div>
+      <div class="row"><dt>Video Production</dt><dd>Delivered video assets across social, promotional, and B2B channels.</dd></div>
+      <div class="row"><dt>3D &amp; VFX</dt><dd>Integrated complex 3D assets and dynamic VFX sequences into advertisements.</dd></div>
+      <div class="row"><dt>Brand Design</dt><dd>Designed branding creatives, marketing posters, and modern vector layouts.</dd></div>
+      <div class="row"><dt>Digital Campaigns</dt><dd>Coordinated cross-platform campaigns to support brand engagement.</dd></div>
     </dl>
   </section>
 
   <section>
-    <h2>Education</h2>
-    <div>
-      <div class="edu">
-        <h3>Advanced Diploma in Animation, VFX &amp; Graphic Design</h3>
-        <p>Arena Animation, Ahmedabad | 2021 – 2023</p>
-        <p>Animation, visual effects, motion graphics, graphic design and video editing</p>
-      </div>
-      <div class="edu">
-        <h3>Bachelor of Arts (BA)</h3>
-        <p class="where">2023</p>
-      </div>
-      <div class="edu">
-        <h3>12th Grade, RBSE</h3>
-        <p class="where">2019</p>
-      </div>
-      <div class="edu">
-        <h3>10th Grade, RBSE</h3>
-        <p class="where">2017</p>
-      </div>
-    </div>
+    <h2>Professional Snapshot</h2>
+    <dl>
+      <div class="row"><dt>5+ years</dt><dd>Experience across India and Dubai markets</dd></div>
+      <div class="row"><dt>120+ video assets</dt><dd>Delivered across creative projects</dd></div>
+      <div class="row"><dt>Agency &amp; B2B</dt><dd>Client and campaign experience</dd></div>
+    </dl>
   </section>
+
 
   <section>
     <h2>Additional Information</h2>
     <dl>
       <div class="row"><dt>Languages</dt><dd>English, Hindi, Gujarati</dd></div>
-      <div class="row"><dt>Interests</dt><dd>I enjoy 3D creation, travelling, painting and dance.</dd></div>
+      <div class="row"><dt>Creative interests</dt><dd>3D graphic creation, travelling, painting, and dance</dd></div>
+      <div class="row"><dt>AI tools</dt><dd>GPT and Gemini for everyday creative support</dd></div>
     </dl>
   </section>
 </main>
